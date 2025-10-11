@@ -79,7 +79,7 @@ header {
 	color: white;
 }
 .about-me{
-	background-color: rgb(118, 116, 116);
+	background-color: rgb(183, 178, 178);
 	display: flex;
 	max-width: 1200px;
 }
@@ -88,4 +88,7 @@ header {
 	margin: auto;
 	border: none;
 	border-radius:15px;
+}
+.about-h3{
+	font-weight: 100;
 }

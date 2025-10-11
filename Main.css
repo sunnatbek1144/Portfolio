@@ -78,3 +78,14 @@ header {
 	background-color: #2563eb;
 	color: white;
 }
+.about-me{
+	background-color: rgb(118, 116, 116);
+	display: flex;
+	max-width: 1200px;
+}
+.button{
+	display: flex;
+	margin: auto;
+	border: none;
+	border-radius:15px;
+}

@@ -2,98 +2,31 @@
 	padding: 0;
 	margin: 0;
 }
-
-header {
-	display: flex;
-	box-shadow: 0px 5px 5px rgb(230, 230, 230);
-	padding: 10px 40px 10px 40px;
+.portfolio{
+	color: #1e40af;
+	font-size: 20px;
+	font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
 }
-
-.nav-1 {
-	width: 50%;
-	display: flex;
-	text-align: start;
+.nav1{
 	align-items: center;
-	font-size: 1.5rem;
-	color: #2563eb;
-	font-weight: bolder;
-}
-
-.nav-2 {
-	width: 50%;
+	padding: 16px 32px;
+	background-color: #fff;
+	font-size: 16px;
+	border-bottom: 5px solid #fff;
+	box-shadow: 5px 5px 10px gray;
 	display: flex;
-	justify-content: end;
-	align-items: center;
-	font-weight: 600;
-	gap: 50px;
+	justify-content: space-between;
 }
-.nav-2 a {
-	color: black;
+.box{
 	text-decoration: none;
+	padding: 15px;
+	align-items: end;
 }
-.nav-2 a:first-child {
-	color: #2563eb;
-}
-.nav-2 a:hover {
-	color: #2563eb;
-}
-
-.rasm {
-	max-width: 1200px;
-	margin: 10px auto;
-	display: flex;
-	justify-content: center;
-	border-radius: 50%;
-}
-
-.text-box {
-	text-align: center;
-}
-
-.first {
-}
-
-.first button:first-child {
-	width: 120px;
-	background-color: #2563eb;
-	padding: 10px;
-	color: white;
-	border: none;
-	border-radius: 7px;
-}
-
-.first button:last-child {
-	color: #2563eb;
-	border: 1px solid #2563eb;
-	width: 120px;
-	border-radius: 7px;
-	padding: 10px;
-	background-color: white;
-}
-
-.first button:first-child:hover {
-	background-color: #1e40af;
-}
-.first button:last-child:hover {
-	background-color: #2563eb;
-	color: white;
-}
-.about-me{
-	background-color: rgb(183, 178, 178);
-	display: flex;
-	height: 30vh;
+.hamburger.span{
+	color: black;
 
 }
-.button{
-	display: flex;
-	margin: auto;
-	border: none;
-	border-radius:15px;
-}
-.about-h3{
-	font-weight: 100;
-	justify-content: center;
-}
-.About-h1{
- text-align: center;
-}
+.home{
+		color: #1e40af;
+} 
+

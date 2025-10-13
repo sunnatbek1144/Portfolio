@@ -95,3 +95,23 @@ body{
 	color: #fff;
 	background-color: blue;
 }
+.logos{
+	justify-content: center;
+	display: flex;
+	margin: 10px;
+}
+.fa-github{
+	padding: 0px 5px;
+	width: 30px;
+	height: 30px;
+}
+.fa-telegram{
+	padding: 0px 5px;
+	width: 30px;
+	height: 30px;
+}
+.fa-instagram{
+	padding: 0px 5px;
+	width: 30px;
+	height: 30px;
+}
